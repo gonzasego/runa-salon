@@ -20,7 +20,7 @@ if (gal) {
   const limite = parseInt(gal.dataset.limite || trabajos.length, 10);
   const visibles = trabajos.slice(0, limite);
   gal.innerHTML = visibles.map((t, i) =>
-    `<figure data-i="${i}"><span class="badge despues">Después</span><img src="${t[0]}" alt="${t[1]}" loading="lazy"><figcaption>${t[1]}</figcaption></figure>`
+    `<figure data-i="${i}"><img src="${t[0]}" alt="${t[1]}" loading="lazy"><figcaption>${t[1]}</figcaption></figure>`
   ).join('');
 
   const lb = document.getElementById('lightbox');
